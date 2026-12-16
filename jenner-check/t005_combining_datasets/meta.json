@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_combining_datasets",
+  "source_file": "Combining SAS Datsets.sas",
+  "source_blob_sha": "c6af2420f42d3a7b074ca9090aad9ecc594d8d3c",
+  "source_commit": "564fb06852398fd6c9562c1be19a48dde00510d4",
+  "notes": "SET stacking and MERGE BY id; the PROC SORT step (by = dept) is omitted, the rest unchanged"
+}

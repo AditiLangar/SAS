@@ -1,0 +1,88 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data train;
+4          input x y;
+5          datalines;
+15         ;
+
+NOTE: The data set WORK.TRAIN has 9 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=train;
+17
+18
+19         proc sgscatter data=train;
+
+NOTE: There were 9 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20         plot x*y;
+21
+22         proc reg data=train;
+NOTE: PROCEDURE SGSCATTER used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.09 seconds
+      
+
+23         model y = x/clb;
+24
+25         data test;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         input x y;
+27         datalines;
+29         ;
+
+NOTE: The data set WORK.TEST has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30         proc print data=test;
+31
+32         data train;
+
+NOTE: There were 1 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         set train test;
+34         proc print data=train;
+
+NOTE: There were 9 observations read from the data set WORK.TRAIN.
+NOTE: There were 1 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.TRAIN has 10 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+35
+36         proc reg data= train;
+
+NOTE: There were 10 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         model y = x/cli;
+38
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,35 @@
+                                                   The Jenner System            12:15 Wednesday, December 16, 2026     1
+
+                                                  emp_    emp_        emp_
+                                           Obs     id     name      vertical
+
+                                            1      101    james     sas
+                                            2      102    jacob     pythob
+                                            3      103    edward    r
+                                            4      104    bella     tableau
+                                            5      105    reene     hadoop
+
+
+                                                   The Jenner System            12:15 Wednesday, December 16, 2026     2
+
+                                              emp_    emp_        emp_
+                                       Obs     id     name      vertical     DOJ
+
+                                        1      101    james     sas         19368
+                                        2      102    jacob     pythob      19735
+                                        3      103    edward    r           20166
+                                        4      104    bella     tableau     22181
+                                        5      105    reene     hadoop      14963
+
+
+                                                   The Jenner System            12:15 Wednesday, December 16, 2026     3
+
+                                           emp_    emp_        emp_
+                                    Obs     id     name      vertical           DOJ
+
+                                     1      101    james     sas         10/01/2013
+                                     2      102    jacob     pythob      12/01/2014
+                                     3      103    edward    r           19/03/2015
+                                     4      104    bella     tableau     23/09/2020
+                                     5      105    reene     hadoop      19/12/2000
+

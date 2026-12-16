@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_linear_regression",
+  "source_file": "Linear Regression.sas",
+  "source_blob_sha": "b42227dad294d046ad02c4df85acc83e62ab441c",
+  "source_commit": "564fb06852398fd6c9562c1be19a48dde00510d4",
+  "notes": "PROC REG with CLB and CLI on a 9-row dataset; script unchanged"
+}

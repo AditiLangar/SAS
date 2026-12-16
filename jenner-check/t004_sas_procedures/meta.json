@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sas_procedures",
+  "source_file": "SAS Procedures.sas",
+  "source_blob_sha": "67cc5f025b4686ed3b4592265579844699c42d0d",
+  "source_commit": "564fb06852398fd6c9562c1be19a48dde00510d4",
+  "notes": "PROC CONTENTS/FREQ/MEANS/UNIVARIATE; script unchanged"
+}

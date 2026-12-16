@@ -1,0 +1,99 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data test;
+4          input a b$;
+5          datalines;
+11         ;
+
+NOTE: The data set WORK.TEST has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12         proc print data=test;
+13
+14         data new;
+
+NOTE: There were 5 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15         set test;
+16         where a = 101
+17         ;
+18         run;
+
+NOTE: There were 1 observations read from the data set WORK.TEST.
+      WHERE a=101;
+NOTE: The data set WORK.NEW has 1 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         data new;
+21         set test;
+22         where a > 102
+23         ;
+24         run;
+
+NOTE: There were 3 observations read from the data set WORK.TEST.
+      WHERE a>102;
+NOTE: The data set WORK.NEW has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+25
+26         data t2 t3;
+27         set test;
+28         if b = "aditi" then output t2;
+29         else output t3;
+30         run;
+
+NOTE: There were 5 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.T2 has 1 observations and 2 variables.
+NOTE: The data set WORK.T3 has 4 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+31
+32         data t4;
+33         set test;
+34         if b = "aditi" then tag = "Data Scientist";
+35         else tag = "IT";
+36         run;
+
+NOTE: There were 5 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.T4 has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38
+39         data t5;
+40         set test;
+41         select(a);
+42         when(101) type = "Data Scientist";
+43         when(103) type = "HR";
+44         otherwise type = "IT";
+45         END;
+46         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.T5 has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
