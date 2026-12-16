@@ -1,0 +1,123 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data t1;
+4          input id name$;
+5          datalines;
+11         ;
+
+NOTE: The data set WORK.T1 has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12         proc print data=t1;
+13
+14         data t2;
+
+NOTE: There were 5 observations read from the data set WORK.T1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15         input dept$ location$;
+16         datalines;
+22         ;
+
+NOTE: The data set WORK.T2 has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23         proc print data=t2;
+24
+25         data combined;
+
+NOTE: There were 5 observations read from the data set WORK.T2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         set t1 t2;
+27         run;
+
+NOTE: There were 5 observations read from the data set WORK.T1.
+NOTE: There were 5 observations read from the data set WORK.T2.
+NOTE: The data set WORK.COMBINED has 10 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+28
+29         data t3;
+30         input id name$;
+31         datalines;
+34         ;
+
+NOTE: The data set WORK.T3 has 2 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         proc print data=t3;
+36
+37         data combined1;
+
+NOTE: There were 2 observations read from the data set WORK.T3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38         set t1 t3;
+39         run;
+
+NOTE: There were 5 observations read from the data set WORK.T1.
+NOTE: There were 2 observations read from the data set WORK.T3.
+NOTE: The data set WORK.COMBINED1 has 7 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+40
+41         data t4;
+42         input id dept$ location$;
+43         datalines;
+49         ;
+
+NOTE: The data set WORK.T4 has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50         proc print data=t4;
+51
+52         data combined2;
+
+NOTE: There were 5 observations read from the data set WORK.T4.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53         merge t1 t4;
+54         by id;
+55         run;
+
+NOTE: There were 5 observations read from the data set WORK.T1.
+NOTE: There were 5 observations read from the data set WORK.T4.
+NOTE: The data set WORK.COMBINED2 has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+56

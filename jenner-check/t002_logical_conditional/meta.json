@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logical_conditional",
+  "source_file": "Logical and Conditional Statements.sas",
+  "source_blob_sha": "4bcae8772d6173e9642cdb195e6ccacd1b71742e",
+  "source_commit": "564fb06852398fd6c9562c1be19a48dde00510d4",
+  "notes": "WHERE, IF/ELSE, SELECT/WHEN on a 5-row dataset; script unchanged"
+}

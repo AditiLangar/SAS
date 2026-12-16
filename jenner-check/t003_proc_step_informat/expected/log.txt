@@ -1,0 +1,75 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data employee_info;
+4          input emp_id emp_name$ emp_vertical$;
+5          datalines;
+11         ;
+12         run;
+
+NOTE: The data set WORK.EMPLOYEE_INFO has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13
+14         proc print data=employee_info;
+15         run;
+
+NOTE: There were 5 observations read from the data set WORK.EMPLOYEE_INFO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16
+17         data employee_info;
+18         input emp_id emp_name$ emp_vertical$ DOJ;
+19         informat DOJ ddmmyy10.;
+20         datalines;
+26         ;
+27         run;
+
+NOTE: The data set WORK.EMPLOYEE_INFO has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         proc print data=employee_info;
+30         run;
+
+NOTE: There were 5 observations read from the data set WORK.EMPLOYEE_INFO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         data employee_info;
+33         input emp_id emp_name$ emp_vertical$ DOJ;
+34         informat DOJ ddmmyy10.;
+35         FORMAT DOJ ddmmyy10.;
+36         datalines;
+42         ;
+43         run;
+
+NOTE: The data set WORK.EMPLOYEE_INFO has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         proc print data=employee_info;
+46         run;
+
+NOTE: There were 5 observations read from the data set WORK.EMPLOYEE_INFO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47
